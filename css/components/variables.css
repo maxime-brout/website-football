@@ -1,0 +1,13 @@
+:root {
+  --red:         #e8001d;
+  --red-dark:    #b8001a;
+  --red-light:   #fef0f2;
+  --text:        #1a1a1a;
+  --text-muted:  #777;
+  --bg:          #f5f5f3;
+  --white:       #ffffff;
+  --border:      #e2e2de;
+  --radius:      10px;
+  --shadow:      0 2px 14px rgba(0,0,0,0.08);
+  --max-width:   1080px;
+}

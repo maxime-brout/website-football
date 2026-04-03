@@ -1,0 +1,13 @@
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--white);
+  box-shadow: var(--shadow);
+}
+
+.avatar--large {
+  width: 110px;
+  height: 110px;
+}
